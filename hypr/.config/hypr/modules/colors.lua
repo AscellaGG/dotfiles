@@ -1,24 +1,24 @@
 
 return {
     -- Backgrounds
-    bg          = "#282A36",
-    surface     = "#44475A",
-    surface_alt = "#343746",
+    bg          = "#514277",
+    surface     = "#6D5A9B",
+    surface_alt = "#806BB0",
 
     -- Text
-    fg          = "#F8F8F2",
-    muted       = "#6272A4",
+    fg          = "#FFF4FA",
+    muted       = "#D2BDEB",
 
     -- Primary accents
-    pink        = "#FF79C6",
-    purple      = "#BD93F9",
+    pink        = "#F49BC5",
+    purple      = "#C79BEA",
 
     -- Secondary accents
-    sage        = "#A3BE8C",
-    gold        = "#EBCB8B",
-    blue        = "#8BE9FD",
+    sage        = "#A9D9C5",
+    gold        = "#FFD36A",
+    blue        = "#A9D1F5",
 
     -- Status colours
-    red         = "#FF5555",
-    green       = "#50FA7B",
+    red         = "#F27D9B",
+    green       = "#A9D9C5",
 }

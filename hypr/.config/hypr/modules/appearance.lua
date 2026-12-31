@@ -9,9 +9,9 @@ local colors = require("modules.colors")
 -- GENERAL APPEARANCE
 hl.config({
     general = {
-        gaps_in = 5,
-        gaps_out = 10,
-        border_size = 2,
+        gaps_in = 8,
+        gaps_out = 14,
+        border_size = 3,
 
         col = {
             active_border = {
@@ -27,24 +27,24 @@ hl.config({
     },
 
     decoration = {
-        rounding = 10,
+        rounding = 16,
         rounding_power = 2,
 
-        active_opacity = 1.0,
-        inactive_opacity = 1.0,
+        active_opacity = 0.98,
+        inactive_opacity = 0.94,
 
         shadow = {
             enabled = true,
-            range = 4,
-            render_power = 3,
-            color = 0xee1a1a1a,
+            range = 8,
+            render_power = 4,
+            color = 0xcc1f1733,
         },
 
         blur = {
             enabled = true,
-            size = 3,
-            passes = 1,
-            vibrancy = 0.1696,
+            size = 6,
+            passes = 2,
+            vibrancy = 0.28,
         },
     },
 
