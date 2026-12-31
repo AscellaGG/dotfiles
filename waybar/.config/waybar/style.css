@@ -1,0 +1,152 @@
+/* =================================
+   DRACULA MEETS COZY
+   ================================= */
+
+@define-color bg       #282A36;
+@define-color surface  #44475A;
+@define-color surface2 #343746;
+@define-color fg       #F8F8F2;
+@define-color muted    #6272A4;
+
+@define-color pink     #FF79C6;
+@define-color purple   #BD93F9;
+@define-color sage     #A3BE8C;
+@define-color gold     #EBCB8B;
+@define-color blue     #8BE9FD;
+
+/* GLOBAL */
+
+* {
+  font-family: "JetBrainsMono Nerd Font", "Noto Sans", sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  min-height: 0;
+  border: none;
+  border-radius: 0;
+}
+
+/* MAIN BAR */
+
+window#waybar {
+  background: transparent;
+  color: @fg;
+}
+
+window#waybar > box {
+  background: @bg;
+  border: 1px solid @surface;
+  border-radius: 12px;
+  margin: 2px;
+}
+
+/* WORKSPACES */
+
+#workspaces {
+  margin: 5px 8px;
+  padding: 3px;
+  background: @surface;
+  border-radius: 9px;
+}
+
+#workspaces button {
+  color: @muted;
+  background: transparent;
+  padding: 0 10px;
+  margin: 0 2px;
+  border-radius: 7px;
+  transition: all 0.2s ease;
+}
+
+#workspaces button:hover {
+  background: @surface2;
+  color: @fg;
+  box-shadow: none;
+}
+
+#workspaces button.active {
+  background: @purple;
+  color: @bg;
+}
+
+#workspaces button.occupied {
+  color: @pink;
+}
+
+#workspaces button.urgent {
+  background: @pink;
+  color: @bg;
+}
+
+/* CLOCK */
+
+#clock {
+  color: @pink;
+  font-size: 14px;
+  font-weight: bold;
+  padding: 0 14px;
+}
+
+/* RIGHT SIDE MODULES */
+
+#network,
+#pulseaudio,
+#cpu,
+#memory,
+#backlight,
+#battery,
+#tray {
+  background: @surface;
+  padding: 0 11px;
+  margin: 5px 2px;
+  border-radius: 8px;
+}
+
+#network {
+  color: @blue;
+}
+
+#pulseaudio {
+  color: @pink;
+}
+
+#cpu {
+  color: @purple;
+}
+
+#memory {
+  color: @sage;
+}
+
+#backlight {
+  color: @gold;
+}
+
+#battery {
+  color: @sage;
+}
+
+#battery.warning {
+  color: @gold;
+}
+
+#battery.critical:not(.charging) {
+  color: @pink;
+}
+
+#tray {
+  padding: 0 8px;
+  margin-right: 10px;
+}
+
+/* TOOLTIP */
+
+tooltip {
+  background: @bg;
+  border: 1px solid @purple;
+  border-radius: 8px;
+}
+
+tooltip label {
+  color: @fg;
+  padding: 5px;
+}
